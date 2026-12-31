@@ -1,7 +1,13 @@
 import Allvideos from "../Components/Allvideos";
+import SearchBar from "../Components/SearchBar";
 
 const Home = () => {
-  return <Allvideos />;
+  return (
+    <>
+      <SearchBar />
+      <Allvideos />;
+    </>
+  );
 };
 
 export default Home;
