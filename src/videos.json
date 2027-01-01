@@ -1,13 +1,13 @@
 [
   {
     "id": 1,
-    "title": "How to learn react",
+    "title": "How to learn React",
     "url": "https://www.youtube.com/watch?v=SqcY0GlETPk",
     "cover": "https://img.youtube.com/vi/SqcY0GlETPk/hqdefault.jpg"
   },
   {
     "id": 2,
-    "title": "How to learn css",
+    "title": "How to learn Css3",
     "url": "https://www.youtube.com/watch?v=0W6qz0-aDaM",
     "cover": "https://img.youtube.com/vi/0W6qz0-aDaM/hqdefault.jpg"
   }
